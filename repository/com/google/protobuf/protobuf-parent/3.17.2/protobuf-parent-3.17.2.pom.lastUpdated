@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 15:34:59 CST 2026
+@default-eisoomaven-https\://github.com/LuckyCaptain-go/maven-repository/.lastUpdated=1768289699211
+@default-luckyfei-maven-repo-release-https\://github.com/LuckyCaptain-go/maven-repository/release/repository/.lastUpdated=1768289699205
+file\:///D\:/fengfei-maven/maven-repository/repository/.error=
+file\:///D\:/fengfei-maven/maven-repository/repository/.lastUpdated=1768289699206
+https\://github.com/LuckyCaptain-go/maven-repository/.error=Could not transfer artifact com.google.protobuf\:protobuf-parent\:pom\:3.17.2 from/to eisoomaven (https\://github.com/LuckyCaptain-go/maven-repository)\: (certificate_unknown) PKIX path building failed\: sun.security.provider.certpath.SunCertPathBuilderException\: unable to find valid certification path to requested target
+https\://github.com/LuckyCaptain-go/maven-repository/release/repository/.error=Could not transfer artifact com.google.protobuf\:protobuf-parent\:pom\:3.17.2 from/to luckyfei-maven-repo-release (https\://github.com/LuckyCaptain-go/maven-repository/release/repository)\: (certificate_unknown) PKIX path building failed\: sun.security.provider.certpath.SunCertPathBuilderException\: unable to find valid certification path to requested target
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768289699239

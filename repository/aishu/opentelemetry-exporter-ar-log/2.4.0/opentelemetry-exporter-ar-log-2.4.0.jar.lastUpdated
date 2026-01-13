@@ -1,0 +1,12 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 15:49:23 CST 2026
+@default-eisoomaven-https\://github.com/LuckyCaptain-go/maven-repository/.lastUpdated=1768290563704
+@default-luckyfei-maven-repo-release-https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/.lastUpdated=1768290563685
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768272127985
+http\://0.0.0.0/.error=Could not transfer artifact cn.aishu\:opentelemetry-exporter-ar-log\:jar\:2.4.0 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+https\://github.com/LuckyCaptain-go/maven-repository/.error=Could not transfer artifact aishu\:opentelemetry-exporter-ar-log\:jar\:2.4.0 from/to eisoomaven (https\://github.com/LuckyCaptain-go/maven-repository)\: transfer failed for https\://github.com/LuckyCaptain-go/maven-repository/aishu/opentelemetry-exporter-ar-log/2.4.0/opentelemetry-exporter-ar-log-2.4.0.jar
+https\://maven.aliyun.com/repository/public/.error=
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768290563664
+https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/.error=Could not transfer artifact aishu\:opentelemetry-exporter-ar-log\:jar\:2.4.0 from/to luckyfei-maven-repo-release (https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/aishu/opentelemetry-exporter-ar-log/2.4.0/opentelemetry-exporter-ar-log-2.4.0.jar
+https\://repo.maven.apache.org/maven2/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1768272128816

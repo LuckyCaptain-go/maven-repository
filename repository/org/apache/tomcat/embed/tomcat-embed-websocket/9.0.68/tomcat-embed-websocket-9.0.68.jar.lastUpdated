@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 15:49:23 CST 2026
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768284139191
+@default-yihui-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768284138852
+file\:///D\:/fengfei-maven/maven-repository/repository/.error=
+file\:///D\:/fengfei-maven/maven-repository/repository/.lastUpdated=1768284139079
+http\://0.0.0.0/.error=Could not transfer artifact org.apache.tomcat.embed\:tomcat-embed-websocket\:jar\:9.0.68 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768290563651
+https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.error=Could not transfer artifact org.apache.tomcat.embed\:tomcat-embed-websocket\:jar\:9.0.68 from/to yihui-maven-repo-release (https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/org/apache/tomcat/embed/tomcat-embed-websocket/9.0.68/tomcat-embed-websocket-9.0.68.jar

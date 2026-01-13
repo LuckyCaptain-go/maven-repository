@@ -1,0 +1,13 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 15:49:19 CST 2026
+@default-eisoomaven-https\://github.com/LuckyCaptain-go/maven-repository/.lastUpdated=1768290559033
+@default-luckyfei-maven-repo-release-https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/.lastUpdated=1768290559027
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768284116590
+@default-yihui-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768284116587
+file\:///D\:/fengfei-maven/maven-repository/repository/.error=
+file\:///D\:/fengfei-maven/maven-repository/repository/.lastUpdated=1768284116590
+http\://0.0.0.0/.error=Could not transfer artifact io.dropwizard.metrics\:metrics-parent\:pom\:4.2.19 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+https\://github.com/LuckyCaptain-go/maven-repository/.error=Could not transfer artifact io.dropwizard.metrics\:metrics-parent\:pom\:4.2.19 from/to eisoomaven (https\://github.com/LuckyCaptain-go/maven-repository)\: transfer failed for https\://github.com/LuckyCaptain-go/maven-repository/io/dropwizard/metrics/metrics-parent/4.2.19/metrics-parent-4.2.19.pom
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768290559039
+https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/.error=Could not transfer artifact io.dropwizard.metrics\:metrics-parent\:pom\:4.2.19 from/to luckyfei-maven-repo-release (https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/io/dropwizard/metrics/metrics-parent/4.2.19/metrics-parent-4.2.19.pom
+https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.error=Could not transfer artifact io.dropwizard.metrics\:metrics-parent\:pom\:4.2.19 from/to yihui-maven-repo-release (https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/io/dropwizard/metrics/metrics-parent/4.2.19/metrics-parent-4.2.19.pom

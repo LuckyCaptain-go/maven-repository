@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 15:49:23 CST 2026
+classgraph-4.8.83.jar>aliyun=
+classgraph-4.8.83.jar>aliyunmaven=
+classgraph-4.8.83.pom>aliyun=
+classgraph-4.8.83.pom>aliyunmaven=

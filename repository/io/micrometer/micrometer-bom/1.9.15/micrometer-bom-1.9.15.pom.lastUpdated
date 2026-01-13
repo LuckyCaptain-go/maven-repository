@@ -1,0 +1,13 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 15:49:19 CST 2026
+@default-eisoomaven-https\://github.com/LuckyCaptain-go/maven-repository/.lastUpdated=1768290559130
+@default-luckyfei-maven-repo-release-https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/.lastUpdated=1768290559127
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768284116919
+@default-yihui-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768284116914
+file\:///D\:/fengfei-maven/maven-repository/repository/.error=
+file\:///D\:/fengfei-maven/maven-repository/repository/.lastUpdated=1768284116918
+http\://0.0.0.0/.error=Could not transfer artifact io.micrometer\:micrometer-bom\:pom\:1.9.15 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+https\://github.com/LuckyCaptain-go/maven-repository/.error=Could not transfer artifact io.micrometer\:micrometer-bom\:pom\:1.9.15 from/to eisoomaven (https\://github.com/LuckyCaptain-go/maven-repository)\: transfer failed for https\://github.com/LuckyCaptain-go/maven-repository/io/micrometer/micrometer-bom/1.9.15/micrometer-bom-1.9.15.pom
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768290559137
+https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/.error=Could not transfer artifact io.micrometer\:micrometer-bom\:pom\:1.9.15 from/to luckyfei-maven-repo-release (https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/io/micrometer/micrometer-bom/1.9.15/micrometer-bom-1.9.15.pom
+https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.error=Could not transfer artifact io.micrometer\:micrometer-bom\:pom\:1.9.15 from/to yihui-maven-repo-release (https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/io/micrometer/micrometer-bom/1.9.15/micrometer-bom-1.9.15.pom

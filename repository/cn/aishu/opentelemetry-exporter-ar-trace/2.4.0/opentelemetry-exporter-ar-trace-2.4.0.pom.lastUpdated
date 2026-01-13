@@ -1,0 +1,16 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 16:04:02 CST 2026
+@default-eisoomaven-https\://github.com/LuckyCaptain-go/maven-repository/.lastUpdated=1768291442487
+@default-luckyfei-maven-repo-release-http\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/.lastUpdated=1768291442476
+@default-luckyfei-maven-repo-release-https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/.lastUpdated=1768291316593
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768272122837
+http\://0.0.0.0/.error=Could not transfer artifact cn.aishu\:opentelemetry-exporter-ar-trace\:pom\:2.4.0 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+http\://maven.aliyun.com/repository/public/.error=
+http\://maven.aliyun.com/repository/public/.lastUpdated=1768291404371
+http\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/.error=Could not transfer artifact cn.aishu\:opentelemetry-exporter-ar-trace\:pom\:2.4.0 from/to luckyfei-maven-repo-release (http\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository)\: (certificate_unknown) PKIX path building failed\: sun.security.provider.certpath.SunCertPathBuilderException\: unable to find valid certification path to requested target
+https\://github.com/LuckyCaptain-go/maven-repository/.error=Could not transfer artifact cn.aishu\:opentelemetry-exporter-ar-trace\:pom\:2.4.0 from/to eisoomaven (https\://github.com/LuckyCaptain-go/maven-repository)\: (certificate_unknown) PKIX path building failed\: sun.security.provider.certpath.SunCertPathBuilderException\: unable to find valid certification path to requested target
+https\://maven.aliyun.com/repository/public/.error=
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768291264906
+https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository/.error=Could not transfer artifact cn.aishu\:opentelemetry-exporter-ar-trace\:pom\:2.4.0 from/to luckyfei-maven-repo-release (https\://raw.githubusercontent.com/LuckyCaptain-go/maven-repository/release/repository)\: (certificate_unknown) PKIX path building failed\: sun.security.provider.certpath.SunCertPathBuilderException\: unable to find valid certification path to requested target
+https\://repo.maven.apache.org/maven2/.error=
+https\://repo.maven.apache.org/maven2/.lastUpdated=1768272124820
