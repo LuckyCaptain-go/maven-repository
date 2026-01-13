@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 14:01:57 CST 2026
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768284117620
+@default-yihui-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768284117613
+file\:///D\:/fengfei-maven/maven-repository/repository/.error=
+file\:///D\:/fengfei-maven/maven-repository/repository/.lastUpdated=1768284117619
+http\://0.0.0.0/.error=Could not transfer artifact jakarta.activation\:jakarta.activation-api\:pom\:1.2.2 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768284117641
+https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.error=Could not transfer artifact jakarta.activation\:jakarta.activation-api\:pom\:1.2.2 from/to yihui-maven-repo-release (https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/jakarta/activation/jakarta.activation-api/1.2.2/jakarta.activation-api-1.2.2.pom

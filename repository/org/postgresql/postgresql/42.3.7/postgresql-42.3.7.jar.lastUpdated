@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 14:10:02 CST 2026
+@default-luckyfei-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768284580026
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768284580086
+file\:///D\:/fengfei-maven/maven-repository/repository/.error=
+file\:///D\:/fengfei-maven/maven-repository/repository/.lastUpdated=1768284580070
+http\://0.0.0.0/.error=Could not transfer artifact org.postgresql\:postgresql\:jar\:42.3.7 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768284602028
+https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.error=Could not transfer artifact org.postgresql\:postgresql\:jar\:42.3.7 from/to luckyfei-maven-repo-release (https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/org/postgresql/postgresql/42.3.7/postgresql-42.3.7.jar

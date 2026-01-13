@@ -1,0 +1,17 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 14:37:52 CST 2026
+@default-eisoomaven-http\://repository.aishu.cn\:8081/repository/maven-public/.lastUpdated=1768286272629
+@default-luckfeiclsmaven-https\://github.com/LuckyCaptain-go/maven-repository/.lastUpdated=1768285608144
+@default-luckyfei-maven-repo-release-https\://github.com/LuckyCaptain-go/maven-repository/release/repository/.lastUpdated=1768286262625
+@default-luckyfei-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768285268823
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768284119918
+@default-yihui-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768284119916
+file\:///D\:/fengfei-maven/maven-repository/repository/.error=
+file\:///D\:/fengfei-maven/maven-repository/repository/.lastUpdated=1768284119917
+http\://0.0.0.0/.error=Could not transfer artifact aishu.mq\:tlqHTP2.0-client\:pom\:1.0.0 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+http\://repository.aishu.cn\:8081/repository/maven-public/.error=Could not transfer artifact aishu.mq\:tlqHTP2.0-client\:pom\:1.0.0 from/to eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/)\: Connect to repository.aishu.cn\:8081 [repository.aishu.cn/10.4.16.10] failed\: Connect timed out
+https\://github.com/LuckyCaptain-go/maven-repository/.error=Could not transfer artifact aishu.mq\:tlqHTP2.0-client\:pom\:1.0.0 from/to luckfeiclsmaven (https\://github.com/LuckyCaptain-go/maven-repository)\: (certificate_unknown) PKIX path building failed\: sun.security.provider.certpath.SunCertPathBuilderException\: unable to find valid certification path to requested target
+https\://github.com/LuckyCaptain-go/maven-repository/release/repository/.error=Could not transfer artifact aishu.mq\:tlqHTP2.0-client\:pom\:1.0.0 from/to luckyfei-maven-repo-release (https\://github.com/LuckyCaptain-go/maven-repository/release/repository)\: (certificate_unknown) PKIX path building failed\: sun.security.provider.certpath.SunCertPathBuilderException\: unable to find valid certification path to requested target
+https\://maven.aliyun.com/repository/public/.error=
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768284120694
+https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.error=Could not transfer artifact aishu.mq\:tlqHTP2.0-client\:pom\:1.0.0 from/to luckyfei-maven-repo-release (https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository)\: (certificate_unknown) PKIX path building failed\: sun.security.provider.certpath.SunCertPathBuilderException\: unable to find valid certification path to requested target
