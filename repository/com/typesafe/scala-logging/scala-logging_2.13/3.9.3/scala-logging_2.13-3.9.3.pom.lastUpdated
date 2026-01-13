@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 14:02:17 CST 2026
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768284136864
+@default-yihui-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768284136860
+file\:///D\:/fengfei-maven/maven-repository/repository/.error=
+file\:///D\:/fengfei-maven/maven-repository/repository/.lastUpdated=1768284136863
+http\://0.0.0.0/.error=Could not transfer artifact com.typesafe.scala-logging\:scala-logging_2.13\:pom\:3.9.3 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768284137050
+https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.error=Could not transfer artifact com.typesafe.scala-logging\:scala-logging_2.13\:pom\:3.9.3 from/to yihui-maven-repo-release (https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/com/typesafe/scala-logging/scala-logging_2.13/3.9.3/scala-logging_2.13-3.9.3.pom

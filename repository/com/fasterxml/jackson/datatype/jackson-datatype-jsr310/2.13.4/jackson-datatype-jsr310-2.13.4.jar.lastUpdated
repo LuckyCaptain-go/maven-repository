@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 14:04:07 CST 2026
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768284139189
+@default-yihui-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768284138847
+file\:///D\:/fengfei-maven/maven-repository/repository/.error=
+file\:///D\:/fengfei-maven/maven-repository/repository/.lastUpdated=1768284139076
+http\://0.0.0.0/.error=Could not transfer artifact com.fasterxml.jackson.datatype\:jackson-datatype-jsr310\:jar\:2.13.4 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768284247472
+https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.error=Could not transfer artifact com.fasterxml.jackson.datatype\:jackson-datatype-jsr310\:jar\:2.13.4 from/to yihui-maven-repo-release (https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.13.4/jackson-datatype-jsr310-2.13.4.jar

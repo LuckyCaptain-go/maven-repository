@@ -1,0 +1,13 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Jan 13 14:23:45 CST 2026
+@default-luckyfei-maven-repo-release-https\://github.com/LuckyCaptain-go/maven-repository/release/repository/.lastUpdated=1768285425128
+@default-luckyfei-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768284580025
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1768284139123
+@default-yihui-maven-repo-release-https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.lastUpdated=1768284138760
+file\:///D\:/fengfei-maven/maven-repository/repository/.error=
+file\:///D\:/fengfei-maven/maven-repository/repository/.lastUpdated=1768284138974
+http\://0.0.0.0/.error=Could not transfer artifact aishu.mq\:tlqHTP2.0-client\:jar\:2023-08-16\:1.0.0 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [eisoomaven (http\://repository.aishu.cn\:8081/repository/maven-public/, default, releases)]
+https\://github.com/LuckyCaptain-go/maven-repository/release/repository/.error=Could not transfer artifact aishu.mq\:tlqHTP2.0-client\:jar\:2023-08-16\:1.0.0 from/to luckyfei-maven-repo-release (https\://github.com/LuckyCaptain-go/maven-repository/release/repository)\: transfer failed for https\://github.com/LuckyCaptain-go/maven-repository/release/repository/aishu/mq/tlqHTP2.0-client/1.0.0/tlqHTP2.0-client-1.0.0-2023-08-16.jar
+https\://maven.aliyun.com/repository/public/.error=
+https\://maven.aliyun.com/repository/public/.lastUpdated=1768284247353
+https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/.error=Could not transfer artifact aishu.mq\:tlqHTP2.0-client\:jar\:2023-08-16\:1.0.0 from/to luckyfei-maven-repo-release (https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository)\: transfer failed for https\://raw.githubusercontent.com/liuyueyi/maven-repository/release/repository/aishu/mq/tlqHTP2.0-client/1.0.0/tlqHTP2.0-client-1.0.0-2023-08-16.jar
